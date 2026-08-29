@@ -1,0 +1,15 @@
+Linux Admin Dashboard Report
+============================
+Report Date:
+Sat Aug 29 08:55:00 UTC 2026
+Current User:
+khuffash
+Hostname:
+server
+System Information:
+Linux server 7.0.0-29-generic #29-Ubuntu SMP PREEMPT_DYNAMIC Fri Jul 17 20:52:35 UTC 2026 x86_64 GNU/Linux
+Disk Usage:
+/dev/sda2        25G  7.5G   16G  33% /
+/dev/sr0         51M   51M     0 100% /run/media/khuffash/VBox_GAs_7.2.4
+User Groups:
+khuffash sudo vboxsf
